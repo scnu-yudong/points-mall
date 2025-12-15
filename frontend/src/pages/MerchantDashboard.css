@@ -1,0 +1,60 @@
+.merchant-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+}
+
+.merchant-sidebar {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  height: fit-content;
+  position: sticky;
+  top: 80px;
+}
+
+.merchant-sidebar h2 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+}
+
+.merchant-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.merchant-sidebar nav a {
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.merchant-sidebar nav a:hover,
+.merchant-sidebar nav a.active {
+  background: #e6f7ff;
+  color: #1890ff;
+}
+
+.merchant-main {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.products-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+
+
